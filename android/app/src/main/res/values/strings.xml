@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Marks Entry</string>
+    <string name="title_activity_main">Marks Entry</string>
+    <string name="package_name">com.marksentry.app</string>
+    <string name="custom_url_scheme">com.marksentry.app</string>
+</resources>
